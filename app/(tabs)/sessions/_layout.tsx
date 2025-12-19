@@ -2,7 +2,7 @@ import { Stack } from 'expo-router';
 
 export default function SessionsLayout() {
   return (
-    <Stack screenOptions={{ headerShown: false }}>
+    <Stack>
       <Stack.Screen name="index" />
     </Stack>
   );
